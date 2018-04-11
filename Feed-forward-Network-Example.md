@@ -7,8 +7,8 @@ The example requires the [http://sim.igi.tugraz.at pyevesim],
 [http://www.numpy.org NumPy] and [http://wiki.scipy.org/PyLab/ PyLab] for plotting the results,
 which are imported into namespaces <code>ev</code>, <code>np</code> and <code>pl</code>,
 respectively.
-Only the most important commands are discussed here, the full source code can be
-[[https://github.com/IGITUGraz/nevesim downloaded here]].
+Only the most important commands are discussed here, the full source code can be downloaded here:
+[[https://github.com/IGITUGraz/nevesim]].
 
 ### Code Description
 
