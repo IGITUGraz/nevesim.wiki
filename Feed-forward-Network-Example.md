@@ -62,7 +62,7 @@ was used, with synaptic weights set to 2.
 After mounting recorders to this network and simulating it for 1 second
 we get this result
 
-[[File:Ev_additive_spike_response.png|700px]]
+![](https://github.com/IGITUGraz/nevesim/blob/master/documentation/img/Ev_additive_spike_response.png)
 
 ----
 other [[Examples]]
