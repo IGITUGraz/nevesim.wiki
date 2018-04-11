@@ -5,3 +5,5 @@ Neural EVEnt-based SIMulator
 
 * Additional information including the documentation of the NEVESIM classes can be found here: https://github.com/IGITUGraz/nevesim.
 * On the [[Examples]] page we provide some examples that demonstrate the principle usage of NEVESIM through its Python interface.
+
+* Additional information can be found on the documentation page: [[http://sim.igi.tugraz.at/nevesim/demo.html]]
