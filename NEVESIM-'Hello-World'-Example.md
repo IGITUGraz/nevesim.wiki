@@ -5,6 +5,7 @@ The resulting spike train is then plotted.
 
 The Python program is given by:
 <code>
+
     import pyevesim as ev
     import numpy as np
     import pylab as pl
@@ -34,14 +35,16 @@ The Python program is given by:
 
 The resulting plot looks like this:
 
-[[File:Ev_hello_world.png|600px]]
+![Hello world](https://github.com/IGITUGraz/nevesim/blob/master/documentation/img/Ev_hello_world.png)
 
-==Line-by-line description==
+### Line-by-line description
 
 The example requires the [http://sim.igi.tugraz.at pyevesim],
 [http://www.numpy.org NumPy] and [http://wiki.scipy.org/PyLab/ PyLab],
 which can be imported using:
+
 <code>
+
     import pyevesim as ev
     import numpy as np
     import pylab as pl
@@ -49,6 +52,7 @@ which can be imported using:
 
 
 First a NEVESIM network is created
+
 <code>
     net = ev.EvSimNetwork()
 </code>
@@ -78,7 +82,9 @@ Finally, the recorded spike times are read from the recorder
 
 
 The results can be plotted using PyLab using the following code
+
 <code>
+
     pl.figure( figsize=(8, 3) )
     pl.plot( spike_times, np.zeros(spike_times.shape[0]), '|', markersize=20 )
     pl.xlabel('time [s]')
@@ -88,4 +94,4 @@ The results can be plotted using PyLab using the following code
 </code>
 
 ----
-other [[NEVESIM Examples]]
+other [[Examples]]
