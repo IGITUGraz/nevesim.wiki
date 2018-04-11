@@ -8,7 +8,7 @@ The example requires the [http://sim.igi.tugraz.at pyevesim],
 which are imported into namespaces <code>ev</code>, <code>np</code> and <code>pl</code>,
 respectively.
 Only the most important commands are discussed here, the full source code can be
-[[http://sim.igi.tugraz.at/nevesim/examples/ev_additive_spike_response.py downloaded here]].
+[[https://github.com/IGITUGraz/nevesim downloaded here]].
 
 ### Code Description
 
