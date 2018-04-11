@@ -48,8 +48,7 @@ in Python using the pyevesim package.
 </code>
 
 The resulting plot looks like this
-
-[[File:Ev_field_modifiers.png|600px]]
+![](https://github.com/IGITUGraz/nevesim/blob/master/documentation/img/Ev_field_modifiers.png)
 
 ### Line-by-line description
 
